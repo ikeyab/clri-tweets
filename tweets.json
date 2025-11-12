@@ -1,0 +1,24 @@
+{
+  "tweets": [
+    {
+      "id": "1",
+      "text": "CSIR-CLRI: Workshop on Sustainable Leather Processing — registration open. Visit clri.org for details.",
+      "created_at": "12 Nov 2025 10:00 IST"
+    },
+    {
+      "id": "2",
+      "text": "Happy to share our new publication on eco-friendly tanning methods. Download: clri.org/docs/publication.pdf",
+      "created_at": "05 Nov 2025 16:30 IST"
+    },
+    {
+      "id": "3",
+      "text": "CLRI partners with industry for footwear sizing research — collaborative opportunities available.",
+      "created_at": "30 Oct 2025 09:15 IST"
+    },
+    {
+      "id": "4",
+      "text": "National leather policy workshop — summary and outcomes posted on our website.",
+      "created_at": "18 Oct 2025 14:00 IST"
+    }
+  ]
+}
